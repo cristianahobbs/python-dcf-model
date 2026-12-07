@@ -1,8 +1,8 @@
 Apple Inc. (AAPL)  |  CIK 320193  |  USD millions except per-share
 Source: SEC EDGAR XBRL 10-K filings
-Profile: stable (5-year projection)  |  Valuation base period: FY2026  |  run date 2026-11-30
-Shares: 14,532.2m (cover page 2026-10-23)  |  Price: $358.54  |  Market cap: $5,210,369m
-Market EV: $5,153,545m  =  10.8x FY2026 revenue,  30.1x EBITDA
+Profile: stable (5-year projection)  |  Valuation base period: FY2026  |  run date 2026-12-07
+Shares: 14,532.2m (cover page 2026-10-23)  |  Price: $345.87  |  Market cap: $5,026,246m
+Market EV: $4,969,422m  =  10.4x FY2026 revenue,  29.0x EBITDA
 
 ====================================================================================================
 INCOME STATEMENT
@@ -104,22 +104,22 @@ KEY ASSUMPTIONS (derived from filings unless marked as override)
   cash_yield                     3.25%
   risk_free_rate                 4.25%
   equity_risk_premium            5.00%
-  beta                            1.03
+  beta                            1.05
   terminal_growth                2.50%
   exit_multiple                  25.00
   mid_year_convention             True
   add_back_sbc                   False
   target_debt_weight              None
-  (beta: 60-month regression vs S&P 500, raw 1.05, Blume-adjusted)
+  (beta: 60-month regression vs S&P 500, raw 1.08, Blume-adjusted)
 
 ====================================================================================================
 WACC
 ====================================================================================================
 
-  Cost of equity      9.40%  = 4.25% + 1.03 x 5.00%
+  Cost of equity      9.50%  = 4.25% + 1.05 x 5.00%
   After-tax Kd        2.77%  = 3.40% x (1 - 18.7%)
-  Weights (E / D)     98.5% / 1.5%
-  WACC                9.30%
+  Weights (E / D)     98.4% / 1.6%
+  WACC                9.39%
 
 ====================================================================================================
 DISCOUNTED CASH FLOW
@@ -135,50 +135,50 @@ Capital expenditure  (12,651)  (13,543)  (14,410)  (15,239)  (16,016)
 Change in NWC           5,265     3,254     3,162     3,022     2,835
 Unlevered FCF         142,213   149,858   159,151   167,982   176,209
 EBITDA                180,554   193,285   205,657   217,484   228,577
-Discount factor        0.9565    0.8751    0.8007    0.7325    0.6702
-PV of unlevered FCF   136,029   131,146   127,427   123,055   118,099
+Discount factor        0.9561    0.8740    0.7989    0.7303    0.6676
+PV of unlevered FCF   135,970   130,975   127,152   122,682   117,639
 
                                        Perpetuity growth       Exit multiple
-  PV of projected FCF                            635,755             635,755
-  Terminal value                               2,656,255           5,714,430
-  PV of terminal value                         1,780,273           3,663,369
-  Enterprise value                             2,416,029           4,299,124
+  PV of projected FCF                            634,417             634,417
+  Terminal value                               2,619,727           5,714,430
+  PV of terminal value                         1,748,954           3,647,521
+  Enterprise value                             2,383,371           4,281,938
   + Cash & ST investments                         56,722              56,722
   + LT investments                                80,213              80,213
   - Debt                                          80,111              80,111
   - Non-controlling interest                           0                   0
-  Equity value                                 2,472,853           4,355,948
-  Value per share ($)                             170.16              299.74
-  Upside vs current price                         -52.5%              -16.4%
-  EV / FY2026 revenue                               5.0x                9.0x
-  Terminal value % of EV                           73.7%               85.2%
-  Implied exit EV/EBITDA                           11.6x               25.0x
-  Implied perpetuity growth                        2.50%               6.03%
+  Equity value                                 2,440,195           4,338,762
+  Value per share ($)                             167.92              298.56
+  Upside vs current price                         -51.5%              -13.7%
+  EV / FY2026 revenue                               5.0x                8.9x
+  Terminal value % of EV                           73.4%               85.2%
+  Implied exit EV/EBITDA                           11.5x               25.0x
+  Implied perpetuity growth                        2.50%               6.12%
 
 ====================================================================================================
 REVERSE DCF: what the current price implies (perpetuity method, all else equal)
 ====================================================================================================
 
                                                  Base case    Market-implied
-  Year-1 revenue growth                               7.7%             25.8%
-  5-yr revenue CAGR                                   6.4%             24.4%
-  Year-5 revenue ($m)                              652,878         1,429,370
-  Value per share ($)                               170.16            358.54
-  Growth path shifted by +18.1% every year to match $358.54.
+  Year-1 revenue growth                               7.7%             25.2%
+  5-yr revenue CAGR                                   6.4%             23.9%
+  Year-5 revenue ($m)                              652,878         1,397,736
+  Value per share ($)                               167.92            345.87
+  Growth path shifted by +17.5% every year to match $345.87.
 
 ====================================================================================================
 SANITY CHECK: from the base case to the share price
 ====================================================================================================
 
-  Forecast-free check: FY2026 FCF $136,056m on market EV $5,153,545m is a 2.6% yield. At a 9.3% WACC the price needs FCF to grow 6.5% a year forever.
+  Forecast-free check: FY2026 FCF $136,056m on market EV $4,969,422m is a 2.7% yield. At a 9.4% WACC the price needs FCF to grow 6.5% a year forever.
 
   Cumulative steps (each keeps the ones above):
-  Base case                   WACC 9.3%, g 2.5%               $    170.16
-  Latest-year margin          32.2% -> 33.0%                  $    174.40
-  Add back SBC                street convention               $    192.76
-  WACC -1pt                   9.3% -> 8.3%                    $    224.78
-  Terminal growth +0.5pt      2.5% -> 3.0%                    $    241.73
-  Faster revenue growth       avg 6.4% -> 15.5%/yr            $    358.54
+  Base case                   WACC 9.4%, g 2.5%               $    167.92
+  Latest-year margin          32.2% -> 33.0%                  $    172.09
+  Add back SBC                street convention               $    190.21
+  WACC -1pt                   9.4% -> 8.4%                    $    221.28
+  Terminal growth +0.5pt      2.5% -> 3.0%                    $    237.61
+  Faster revenue growth       avg 6.4% -> 15.1%/yr            $    345.87
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - WACC vs terminal growth (upside vs current price in brackets)
@@ -186,11 +186,11 @@ SENSITIVITY: value per share, $ - WACC vs terminal growth (upside vs current pri
 
 Terminal growth          1.50%          2.00%          2.50%          3.00%          3.50%
 WACC                                                                                      
-8.30%            175.08 (-51%)  185.79 (-48%)  198.34 (-45%)  213.27 (-41%)  231.30 (-35%)
-8.80%            163.51 (-54%)  172.60 (-52%)  183.13 (-49%)  195.49 (-45%)  210.17 (-41%)
-9.30%            153.41 (-57%)  161.22 (-55%)  170.16 (-53%)  180.53 (-50%)  192.69 (-46%)
-9.80%            144.54 (-60%)  151.29 (-58%)  158.97 (-56%)  167.78 (-53%)  177.98 (-50%)
-10.30%           136.68 (-62%)  142.57 (-60%)  149.21 (-58%)  156.77 (-56%)  165.44 (-54%)
+8.39%            172.76 (-50%)  183.13 (-47%)  195.26 (-44%)  209.64 (-39%)  226.96 (-34%)
+8.89%            161.49 (-53%)  170.31 (-51%)  180.52 (-48%)  192.46 (-44%)  206.61 (-40%)
+9.39%            151.65 (-56%)  159.23 (-54%)  167.92 (-51%)  177.96 (-49%)  189.71 (-45%)
+9.89%            142.98 (-59%)  149.55 (-57%)  157.02 (-55%)  165.57 (-52%)  175.45 (-49%)
+10.39%           135.29 (-61%)  141.03 (-59%)  147.50 (-57%)  154.85 (-55%)  163.26 (-53%)
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - WACC vs exit EV/EBITDA (upside vs current price in brackets)
@@ -198,11 +198,11 @@ SENSITIVITY: value per share, $ - WACC vs exit EV/EBITDA (upside vs current pric
 
 Exit EV/EBITDA          21.0x          23.0x          25.0x          27.0x         29.0x
 WACC                                                                                    
-8.30%           270.36 (-25%)  291.48 (-19%)  312.59 (-13%)   333.71 (-7%)  354.82 (-1%)
-8.80%           264.81 (-26%)  285.45 (-20%)  306.08 (-15%)   326.72 (-9%)  347.35 (-3%)
-9.30%           259.41 (-28%)  279.58 (-22%)  299.74 (-16%)  319.91 (-11%)  340.08 (-5%)
-9.80%           254.15 (-29%)  273.86 (-24%)  293.58 (-18%)  313.29 (-13%)  333.00 (-7%)
-10.30%          249.03 (-31%)  268.30 (-25%)  287.57 (-20%)  306.84 (-14%)  326.11 (-9%)
+8.39%           269.30 (-22%)  290.32 (-16%)  311.34 (-10%)   332.37 (-4%)  353.39 (+2%)
+8.89%           263.78 (-24%)  284.32 (-18%)  304.87 (-12%)   325.41 (-6%)  345.96 (+0%)
+9.39%           258.40 (-25%)  278.48 (-19%)  298.56 (-14%)   318.64 (-8%)  338.72 (-2%)
+9.89%           253.17 (-27%)  272.80 (-21%)  292.42 (-15%)  312.05 (-10%)  331.68 (-4%)
+10.39%          248.07 (-28%)  267.26 (-23%)  286.45 (-17%)  305.63 (-12%)  324.82 (-6%)
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - revenue growth vs EBIT margin, perpetuity method (upside vs current price in brackets)
@@ -210,11 +210,11 @@ SENSITIVITY: value per share, $ - revenue growth vs EBIT margin, perpetuity meth
 
 Terminal EBIT margin                 28.2%          30.2%          32.2%          34.2%          36.2%
 Revenue growth (yr1 -> yrN)                                                                           
-3.7% -> 1.1%                 125.62 (-65%)  134.06 (-63%)  142.50 (-60%)  150.94 (-58%)  159.38 (-56%)
-5.7% -> 3.1%                 137.42 (-62%)  146.61 (-59%)  155.81 (-57%)  165.00 (-54%)  174.19 (-51%)
-7.7% -> 5.1%                 150.16 (-58%)  160.16 (-55%)  170.16 (-53%)  180.17 (-50%)  190.17 (-47%)
-9.7% -> 7.1%                 163.89 (-54%)  174.76 (-51%)  185.63 (-48%)  196.50 (-45%)  207.37 (-42%)
-11.7% -> 9.1%                178.68 (-50%)  190.48 (-47%)  202.28 (-44%)  214.08 (-40%)  225.88 (-37%)
+3.7% -> 1.1%                 124.01 (-64%)  132.34 (-62%)  140.67 (-59%)  148.99 (-57%)  157.32 (-55%)
+5.7% -> 3.1%                 135.63 (-61%)  144.70 (-58%)  153.77 (-56%)  162.84 (-53%)  171.92 (-50%)
+7.7% -> 5.1%                 148.18 (-57%)  158.05 (-54%)  167.92 (-51%)  177.78 (-49%)  187.65 (-46%)
+9.7% -> 7.1%                 161.71 (-53%)  172.43 (-50%)  183.15 (-47%)  193.88 (-44%)  204.60 (-41%)
+11.7% -> 9.1%                176.27 (-49%)  187.91 (-46%)  199.55 (-42%)  211.19 (-39%)  222.83 (-36%)
 
 ====================================================================================================
 NOTES & DATA WARNINGS
