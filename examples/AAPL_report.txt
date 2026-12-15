@@ -1,8 +1,8 @@
 Apple Inc. (AAPL)  |  CIK 320193  |  USD millions except per-share
 Source: SEC EDGAR XBRL 10-K filings
-Profile: stable (5-year projection)  |  Valuation base period: FY2026  |  run date 2026-12-07
-Shares: 14,532.2m (cover page 2026-10-23)  |  Price: $345.87  |  Market cap: $5,026,246m
-Market EV: $4,969,422m  =  10.4x FY2026 revenue,  29.0x EBITDA
+Profile: stable (5-year projection)  |  Valuation base period: FY2026  |  run date 2026-12-15
+Shares: 14,532.2m (cover page 2026-10-23)  |  Price: $332.67  |  Market cap: $4,834,421m
+Market EV: $4,777,597m  =  10.0x FY2026 revenue,  27.9x EBITDA
 
 ====================================================================================================
 INCOME STATEMENT
@@ -135,21 +135,21 @@ Capital expenditure  (12,651)  (13,543)  (14,410)  (15,239)  (16,016)
 Change in NWC           5,265     3,254     3,162     3,022     2,835
 Unlevered FCF         142,213   149,858   159,151   167,982   176,209
 EBITDA                180,554   193,285   205,657   217,484   228,577
-Discount factor        0.9561    0.8740    0.7989    0.7303    0.6676
-PV of unlevered FCF   135,970   130,975   127,152   122,682   117,639
+Discount factor        0.9561    0.8740    0.7990    0.7304    0.6677
+PV of unlevered FCF   135,972   130,983   127,164   122,698   117,659
 
                                        Perpetuity growth       Exit multiple
-  PV of projected FCF                            634,417             634,417
-  Terminal value                               2,619,727           5,714,430
-  PV of terminal value                         1,748,954           3,647,521
-  Enterprise value                             2,383,371           4,281,938
+  PV of projected FCF                            634,475             634,475
+  Terminal value                               2,621,294           5,714,430
+  PV of terminal value                         1,750,297           3,648,208
+  Enterprise value                             2,384,773           4,282,684
   + Cash & ST investments                         56,722              56,722
   + LT investments                                80,213              80,213
   - Debt                                          80,111              80,111
   - Non-controlling interest                           0                   0
-  Equity value                                 2,440,195           4,338,762
-  Value per share ($)                             167.92              298.56
-  Upside vs current price                         -51.5%              -13.7%
+  Equity value                                 2,441,597           4,339,508
+  Value per share ($)                             168.01              298.61
+  Upside vs current price                         -49.5%              -10.2%
   EV / FY2026 revenue                               5.0x                8.9x
   Terminal value % of EV                           73.4%               85.2%
   Implied exit EV/EBITDA                           11.5x               25.0x
@@ -160,25 +160,25 @@ REVERSE DCF: what the current price implies (perpetuity method, all else equal)
 ====================================================================================================
 
                                                  Base case    Market-implied
-  Year-1 revenue growth                               7.7%             25.2%
-  5-yr revenue CAGR                                   6.4%             23.9%
-  Year-5 revenue ($m)                              652,878         1,397,736
-  Value per share ($)                               167.92            345.87
-  Growth path shifted by +17.5% every year to match $345.87.
+  Year-1 revenue growth                               7.7%             24.2%
+  5-yr revenue CAGR                                   6.4%             22.9%
+  Year-5 revenue ($m)                              652,878         1,341,621
+  Value per share ($)                               168.01            332.67
+  Growth path shifted by +16.5% every year to match $332.67.
 
 ====================================================================================================
 SANITY CHECK: from the base case to the share price
 ====================================================================================================
 
-  Forecast-free check: FY2026 FCF $136,056m on market EV $4,969,422m is a 2.7% yield. At a 9.4% WACC the price needs FCF to grow 6.5% a year forever.
+  Forecast-free check: FY2026 FCF $136,056m on market EV $4,777,597m is a 2.8% yield. At a 9.4% WACC the price needs FCF to grow 6.4% a year forever.
 
   Cumulative steps (each keeps the ones above):
-  Base case                   WACC 9.4%, g 2.5%               $    167.92
-  Latest-year margin          32.2% -> 33.0%                  $    172.09
-  Add back SBC                street convention               $    190.21
-  WACC -1pt                   9.4% -> 8.4%                    $    221.28
-  Terminal growth +0.5pt      2.5% -> 3.0%                    $    237.61
-  Faster revenue growth       avg 6.4% -> 15.1%/yr            $    345.87
+  Base case                   WACC 9.4%, g 2.5%               $    168.01
+  Latest-year margin          32.2% -> 33.0%                  $    172.19
+  Add back SBC                street convention               $    190.32
+  WACC -1pt                   9.4% -> 8.4%                    $    221.43
+  Terminal growth +0.5pt      2.5% -> 3.0%                    $    237.79
+  Faster revenue growth       avg 6.4% -> 14.1%/yr            $    332.67
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - WACC vs terminal growth (upside vs current price in brackets)
@@ -186,23 +186,23 @@ SENSITIVITY: value per share, $ - WACC vs terminal growth (upside vs current pri
 
 Terminal growth          1.50%          2.00%          2.50%          3.00%          3.50%
 WACC                                                                                      
-8.39%            172.76 (-50%)  183.13 (-47%)  195.26 (-44%)  209.64 (-39%)  226.96 (-34%)
-8.89%            161.49 (-53%)  170.31 (-51%)  180.52 (-48%)  192.46 (-44%)  206.61 (-40%)
-9.39%            151.65 (-56%)  159.23 (-54%)  167.92 (-51%)  177.96 (-49%)  189.71 (-45%)
-9.89%            142.98 (-59%)  149.55 (-57%)  157.02 (-55%)  165.57 (-52%)  175.45 (-49%)
-10.39%           135.29 (-61%)  141.03 (-59%)  147.50 (-57%)  154.85 (-55%)  163.26 (-53%)
+8.39%            172.86 (-48%)  183.24 (-45%)  195.39 (-41%)  209.80 (-37%)  227.14 (-32%)
+8.89%            161.57 (-51%)  170.41 (-49%)  180.63 (-46%)  192.59 (-42%)  206.76 (-38%)
+9.39%            151.72 (-54%)  159.32 (-52%)  168.01 (-49%)  178.07 (-46%)  189.83 (-43%)
+9.89%            143.05 (-57%)  149.63 (-55%)  157.10 (-53%)  165.66 (-50%)  175.56 (-47%)
+10.39%           135.35 (-59%)  141.10 (-58%)  147.58 (-56%)  154.93 (-53%)  163.36 (-51%)
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - WACC vs exit EV/EBITDA (upside vs current price in brackets)
 ====================================================================================================
 
-Exit EV/EBITDA          21.0x          23.0x          25.0x          27.0x         29.0x
-WACC                                                                                    
-8.39%           269.30 (-22%)  290.32 (-16%)  311.34 (-10%)   332.37 (-4%)  353.39 (+2%)
-8.89%           263.78 (-24%)  284.32 (-18%)  304.87 (-12%)   325.41 (-6%)  345.96 (+0%)
-9.39%           258.40 (-25%)  278.48 (-19%)  298.56 (-14%)   318.64 (-8%)  338.72 (-2%)
-9.89%           253.17 (-27%)  272.80 (-21%)  292.42 (-15%)  312.05 (-10%)  331.68 (-4%)
-10.39%          248.07 (-28%)  267.26 (-23%)  286.45 (-17%)  305.63 (-12%)  324.82 (-6%)
+Exit EV/EBITDA          21.0x          23.0x          25.0x         27.0x         29.0x
+WACC                                                                                   
+8.39%           269.34 (-19%)  290.37 (-13%)   311.40 (-6%)  332.43 (-0%)  353.45 (+6%)
+8.89%           263.82 (-21%)  284.37 (-15%)   304.92 (-8%)  325.47 (-2%)  346.02 (+4%)
+9.39%           258.45 (-22%)  278.53 (-16%)  298.61 (-10%)  318.70 (-4%)  338.78 (+2%)
+9.89%           253.21 (-24%)  272.84 (-18%)  292.47 (-12%)  312.10 (-6%)  331.73 (-0%)
+10.39%          248.12 (-25%)  267.31 (-20%)  286.50 (-14%)  305.69 (-8%)  324.88 (-2%)
 
 ====================================================================================================
 SENSITIVITY: value per share, $ - revenue growth vs EBIT margin, perpetuity method (upside vs current price in brackets)
@@ -210,11 +210,11 @@ SENSITIVITY: value per share, $ - revenue growth vs EBIT margin, perpetuity meth
 
 Terminal EBIT margin                 28.2%          30.2%          32.2%          34.2%          36.2%
 Revenue growth (yr1 -> yrN)                                                                           
-3.7% -> 1.1%                 124.01 (-64%)  132.34 (-62%)  140.67 (-59%)  148.99 (-57%)  157.32 (-55%)
-5.7% -> 3.1%                 135.63 (-61%)  144.70 (-58%)  153.77 (-56%)  162.84 (-53%)  171.92 (-50%)
-7.7% -> 5.1%                 148.18 (-57%)  158.05 (-54%)  167.92 (-51%)  177.78 (-49%)  187.65 (-46%)
-9.7% -> 7.1%                 161.71 (-53%)  172.43 (-50%)  183.15 (-47%)  193.88 (-44%)  204.60 (-41%)
-11.7% -> 9.1%                176.27 (-49%)  187.91 (-46%)  199.55 (-42%)  211.19 (-39%)  222.83 (-36%)
+3.7% -> 1.1%                 124.08 (-63%)  132.41 (-60%)  140.74 (-58%)  149.08 (-55%)  157.41 (-53%)
+5.7% -> 3.1%                 135.71 (-59%)  144.79 (-56%)  153.86 (-54%)  162.94 (-51%)  172.01 (-48%)
+7.7% -> 5.1%                 148.27 (-55%)  158.14 (-52%)  168.01 (-49%)  177.89 (-47%)  187.76 (-44%)
+9.7% -> 7.1%                 161.80 (-51%)  172.53 (-48%)  183.26 (-45%)  193.99 (-42%)  204.72 (-38%)
+11.7% -> 9.1%                176.37 (-47%)  188.02 (-43%)  199.67 (-40%)  211.31 (-36%)  222.96 (-33%)
 
 ====================================================================================================
 NOTES & DATA WARNINGS

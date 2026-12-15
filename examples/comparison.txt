@@ -7,15 +7,15 @@ EBIT margin, base period                                       45.6%            
 FCF margin (CFO - capex), base period                          55.6%                        8.7%                       28.4%
 Final-year revenue ($bn)                                        84.0                       444.9                       652.9
 Final-year EBIT margin                                         45.6%                       30.0%                       32.2%
-WACC                                                           11.0%                       12.3%                        9.4%
-DCF enterprise value, perpetuity ($bn)                         244.2                       536.6                     2,383.4
-DCF equity value, perpetuity ($bn)                             254.7                       668.4                     2,440.2
-DCF equity value, exit multiple ($bn)                          396.5                     1,301.3                     4,338.8
-DCF EV / base revenue                                          33.5x                       15.2x                        5.0x
-Terminal value % of EV                                         53.9%                       64.8%                       73.4%
-DCF value per share                                           $98.95                         n/a                     $167.92
-Share price                                                  $177.92                         n/a                     $345.87
-Market cap ($bn)                                               458.0                         n/a                     5,026.2
-Market EV / base revenue                                       61.4x                         n/a                       10.4x
-Market-implied year-1 growth                                  101.5%                         n/a                       25.2%
-Market-implied revenue CAGR                                    37.7%                         n/a                       23.9%
+WACC                                                           10.8%                       12.3%                        9.4%
+DCF enterprise value, perpetuity ($bn)                         249.2                       536.6                     2,384.8
+DCF equity value, perpetuity ($bn)                             259.6                       668.4                     2,441.6
+DCF equity value, exit multiple ($bn)                          401.1                     1,301.3                     4,339.5
+DCF EV / base revenue                                          34.2x                       15.2x                        5.0x
+Terminal value % of EV                                         54.5%                       64.8%                       73.4%
+DCF value per share                                          $100.87                         n/a                     $168.01
+Share price                                                  $175.89                         n/a                     $332.67
+Market cap ($bn)                                               452.7                         n/a                     4,834.4
+Market EV / base revenue                                       60.7x                         n/a                       10.0x
+Market-implied year-1 growth                                  101.0%                         n/a                       24.2%
+Market-implied revenue CAGR                                    37.1%                         n/a                       22.9%
